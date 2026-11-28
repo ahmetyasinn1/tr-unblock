@@ -6,9 +6,15 @@ Türkiye'de engellenen **Discord** ve **Roblox**'u **VPN kullanmadan** açar. Sa
 
 ---
 
+## ⬇️ İndir
+
+**[tr-unblock.zip dosyasını indir](https://github.com/ahmetyasinn1/tr-unblock/releases/latest/download/tr-unblock.zip)** (hazır paket, tek tıkla iner). Tüm sürümler: [Releases](https://github.com/ahmetyasinn1/tr-unblock/releases).
+
+Kaynak kod bu repoda açık, kendin de okuyup derleyebilirsin. Yukarıdaki zip, kurulum dosyalarının hazır halidir.
+
 ## Hızlı başlangıç
 
-1. Bu sayfada **Code → Download ZIP** ile indir, bir klasöre **çıkar** (zip'in içinden açma).
+1. Yukarıdaki **tr-unblock.zip**'i indir ve bir klasöre **çıkar** (zip'in içinden doğrudan açma).
 2. **Kurulumdan önce** [şu listeye](#kurulumdan-önce-bunlara-bak) bak. Avast/AVG kuruluysa önce onu kaldırman gerekiyor.
 3. Birini çift tıkla ve açılan "Yönetici olarak çalıştırılsın mı?" penceresine **Evet** de:
 
